@@ -89,7 +89,7 @@ data-project-messina-weather/
 ├── data/
 │   ├── messina_weather_raw.csv
 │   ├── messina_weather_clean.csv
-│   └── messina_weather.db
+│   └── messina_weather_db.zip   (SQLite database, zipped; also rebuilt by clean_and_load.py)
 ├── charts/
 │   ├── monthly_temperature.png
 │   ├── monthly_rainfall.png
